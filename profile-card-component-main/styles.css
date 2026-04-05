@@ -1,0 +1,124 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Kumbh san', sans-serif;
+}
+
+body{
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.backdrop-up{
+    width: 500px;
+    height: 500px;
+    position: absolute;
+    top: -100px;
+    left: -20px;
+    background-image: url(images/bg-pattern-top.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 10;
+}
+
+.backdrop-down{
+    width: 500px;
+    height: 500px;
+    position: absolute;
+    bottom: -100px;
+    right: -40px;
+    background-image: url(images/bg-pattern-bottom.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 10;
+}
+
+.main{
+   width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(185, 75%, 39%);
+}
+
+.card{
+    width: 375px;
+    background-color: #fff;
+    border-radius: 1rem;
+    overflow: hidden;
+    text-align: center;
+    color:hsl(229, 23%, 23%);
+    position: relative;
+    z-index: 20;
+}
+
+.profile-pic{
+    border-radius: 50%;
+    border: .4em solid #fff;
+    display: block;
+    transform: translate(130px, -50px);
+}
+
+.card-body{
+    margin-top: -2rem ;
+    padding: 0;
+}
+
+span{
+    display: inline-block;
+    color: hsl(227, 10%, 46%);
+    font-weight: 400;
+}
+
+h1{
+    margin-top: 1rem ;
+}
+
+h1 span{
+    margin-left: .5rem;
+    font-weight: 400;
+}
+
+li{
+    list-style: none;
+    margin-bottom: .5rem;
+    font-weight: 400;
+    color: hsl(227, 10%, 46%);
+}
+
+.name{
+    width: 100%;
+    margin: 0;
+}
+
+.location{
+    border-bottom: 1px solid hsl(225, 10%, 92%);
+    padding-bottom: 1.5rem;
+    margin-top: 1rem;
+    color: hsl(227, 10%, 46%);
+}
+
+.stats{
+    display: flex;
+    justify-content: space-around;
+    margin: 1.5rem 0;
+}
+
+.stats span{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    color: hsl(229, 23%, 23%);
+    font-weight: 700;
+    margin-bottom: .5rem;
+}
+
+.stats div span{
+    font-size: .8rem;
+    margin-top: .3rem;
+}
+
